@@ -2,9 +2,7 @@ Wiki Testing...
 
 ## Strings/Blobs
 
-<pre>
-<b>GET</b> key
-</pre>
+##### GET key
 
 Returns the value for a given key as 
 
