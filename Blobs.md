@@ -5,6 +5,10 @@ Returns the value for a given key.
 
     get <key>
 
+#### MGET
+Returns values for multiple keys using an Array response.  If a key does not exist, or a key is not a Blob value, nil is returned.
+
+    mget <keys...>
 
 #### SET
 Sets the value for a given key
