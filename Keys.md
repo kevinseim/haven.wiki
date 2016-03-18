@@ -6,7 +6,7 @@ Deletes a key.
     del <key>
 
 #### EXPIRE
-Sets the key expiration time in milliseconds.
+Sets the key expiration time in milliseconds from the current time.
 
     expire <key> <millis>
 
