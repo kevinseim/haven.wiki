@@ -37,3 +37,8 @@ Decrements a 64-bit integer.  If the key does not exist, a current value of 0 is
 Decrements a 64-bit integer by a given amount.  If the key does not exist, a current value of 0 is used.  If the key is not a integer blob, an error is returned.
 
     decrby <key> <amount>
+
+#### STRLEN
+Returns the size of the Blob in bytes.  For UTF-8 encoded Strings, the size of the Blob may be greater than the number of characters.
+
+    strlen <key>
