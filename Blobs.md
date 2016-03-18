@@ -1,4 +1,4 @@
-Blobs are essentially Redis Strings, but renamed to avoid confusion with Java Strings.  Blobs are used to store UTF-8 encoded Strings, binary data or 64-bit integers.
+Blobs are essentially Redis Strings, but renamed to avoid confusion with Java Strings.  Blobs are used to store UTF-8 encoded Strings, binary data or 64-bit integers.  Blobs are not compressed when stored in memory.
 
 #### GET
 Returns the value for a given key.
