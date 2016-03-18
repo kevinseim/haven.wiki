@@ -1,3 +1,5 @@
+Keys for any data structure support the following commands.
+
 #### DEL
 Deletes a key.
 
