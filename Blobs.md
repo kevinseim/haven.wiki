@@ -27,3 +27,13 @@ Increments a 64-bit integer.  If the key does not exist, a current value of 0 is
 Increments a 64-bit integer by a given amount.  If the key does not exist, a current value of 0 is used.  If the key is not a integer blob, an error is returned.
 
     incrby <key> <amount>
+
+#### DECR
+Decrements a 64-bit integer.  If the key does not exist, a current value of 0 is used.  If the key is not a integer blob, an error is returned.
+
+    decr <key>
+
+#### DECRBY
+Decrements a 64-bit integer by a given amount.  If the key does not exist, a current value of 0 is used.  If the key is not a integer blob, an error is returned.
+
+    decrby <key> <amount>
