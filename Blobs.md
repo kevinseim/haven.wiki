@@ -16,7 +16,6 @@ Sets the value for a given key
     set [options] <key> <value>
     Options:
       -x <millis>   Sets the ttl in milliseconds
-      -xnx          Indicates the ttl should only be applied if the key does not exist
 
 #### INCR
 Increments a 64-bit integer.  If the key does not exist, a current value of 0 is used.  If the key is not a integer blob, an error is returned.
