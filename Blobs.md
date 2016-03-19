@@ -22,32 +22,32 @@ Increments a 64-bit integer.  If the key does not exist, a current value of 0 is
 
     incr [options] <key>
     Options:
-      -xs     Sets the ttl in seconds only if the key does not exist
-      -xm     Sets the ttl in milliseconds only if the key does not exist
+      -x <millis>   Sets the ttl in milliseconds
+      -xn           Only set the ttl if the key did not previously exist
 
 #### INCRBY
 Increments a 64-bit integer by a given amount.  If the key does not exist, a current value of 0 is used.  If the key is not a integer blob, an error is returned.
 
     incrby [options] <key> <amount>
     Options:
-      -xs     Sets the ttl in seconds only if the key does not exist
-      -xm     Sets the ttl in milliseconds only if the key does not exist
+      -x <millis>   Sets the ttl in milliseconds
+      -xn           Only set the ttl if the key did not previously exist
 
 #### DECR
 Decrements a 64-bit integer.  If the key does not exist, a current value of 0 is used.  If the key is not a integer blob, an error is returned.
 
     decr [options] <key>
     Options:
-      -xs     Sets the ttl in seconds only if the key does not exist
-      -xm     Sets the ttl in milliseconds only if the key does not exist
+      -x <millis>   Sets the ttl in milliseconds
+      -xn           Only set the ttl if the key did not previously exist
 
 #### DECRBY
 Decrements a 64-bit integer by a given amount.  If the key does not exist, a current value of 0 is used.  If the key is not a integer blob, an error is returned.
 
     decrby [options] <key> <amount>
     Options:
-      -xs     Sets the ttl in seconds only if the key does not exist
-      -xm     Sets the ttl in milliseconds only if the key does not exist
+      -x <millis>   Sets the ttl in milliseconds
+      -xn           Only set the ttl if the key did not previously exist
 
 #### STRLEN
 Returns the size of the Blob in bytes.  For UTF-8 encoded Strings, the size of the Blob may be greater than the number of characters.
